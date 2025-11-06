@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Team Standup",
+    "date": "2025-11-06",
+    "time": "09:30",
+    "durationMinutes": 30
+  },
+  {
+    "title": "Client Call",
+    "date": "2025-11-06",
+    "time": "09:30",
+    "durationMinutes": 60
+  },
+  {
+    "title": "Lunch with Sam",
+    "date": "2025-11-10",
+    "time": "12:30",
+    "durationMinutes": 60
+  },
+  {
+    "title": "Project Deadline",
+    "date": "2025-11-15",
+    "time": "23:59",
+    "durationMinutes": 30
+  },
+  {
+    "title": "Yoga",
+    "date": "2025-11-01",
+    "time": "06:30",
+    "durationMinutes": 45
+  },
+  {
+    "title": "Design Review",
+    "date": "2025-12-03",
+    "time": "15:00",
+    "durationMinutes": 90
+  }
+]

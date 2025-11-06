@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Calendar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>My Calendar</h1>
+      <div class="controls">
+        <button id="prevBtn">&lt;</button>
+        <div id="monthYear"></div>
+        <button id="nextBtn">&gt;</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="weekdays">
+        <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+      </div>
+      <div id="calendarGrid" class="calendar-grid"></div>
+    </main>
+
+    <footer>
+      <p>Events loaded from <code>events.json</code></p>
+    </footer>
+  </div>
+
+  <template id="eventTemplate">
+    <div class="event-item"></div>
+  </template>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
